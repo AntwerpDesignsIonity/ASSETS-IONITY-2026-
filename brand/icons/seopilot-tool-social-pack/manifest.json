@@ -1,0 +1,252 @@
+{
+  "name": "SEOPilot Tool & Social Icon Pack",
+  "slug": "seopilot-tool-social-pack",
+  "version": "1.0.0",
+  "updated": "2026-12-24",
+  "author": "Johan Wilhelm van Antwerp | Ionity Global (Pty) Ltd | AEDI",
+  "governance": "Policy 986 AED",
+  "license": "AED 900",
+  "counts": {
+    "total": 47,
+    "tools": 14,
+    "social": 20,
+    "brand": 12
+  },
+  "files": [
+    {
+      "path": "brand/pillar-aeo.png",
+      "bytes": 75290,
+      "sha256": "bbcfcb1493bf3f7b1ceb3e8ac297da0ef43303fc89d4ee055fb21c9abb2bc254"
+    },
+    {
+      "path": "brand/pillar-agentic.png",
+      "bytes": 58570,
+      "sha256": "d54fc30bd779fa4f664b76e4cc815eaebfaa438e83adc737f13ceccb417a4504"
+    },
+    {
+      "path": "brand/pillar-analytics.png",
+      "bytes": 56640,
+      "sha256": "e2c4848990f8c7a71aa071fb98e539dadcedd7f157a6a1b8e958e9cefe3c0754"
+    },
+    {
+      "path": "brand/pillar-authority.png",
+      "bytes": 56981,
+      "sha256": "9811074bb8b677d2cf9f151e4b9877e18e25d3d12af9eb899be197a85e38fcfe"
+    },
+    {
+      "path": "brand/pillar-seo.png",
+      "bytes": 64088,
+      "sha256": "07c2023aa139192c221153af9d0fc2bcc60a14ed0f01b0be312240e0364ca66c"
+    },
+    {
+      "path": "brand/seopilot-aedi-avatar.png",
+      "bytes": 88987,
+      "sha256": "4ee0bc234a68d3e458411b07268c772f36542eb315a32859c4db6b88c668602f"
+    },
+    {
+      "path": "brand/seopilot-favicon.png",
+      "bytes": 9160,
+      "sha256": "80c29f039212f185ce4c5c4dc55a40f5c4d1bd403692d6180b673b3390678dd5"
+    },
+    {
+      "path": "brand/seopilot-hero-1200x630.png",
+      "bytes": 634858,
+      "sha256": "f06e2d32e8644b8cddff6da409992c63835f63a57f3846bab347be6d1faec065"
+    },
+    {
+      "path": "brand/seopilot-icon-192.png",
+      "bytes": 60699,
+      "sha256": "3ce88bb8d4cd1a08ac3372f7dd0db046611fc7671154d27f7dad7ab73af2b2a6"
+    },
+    {
+      "path": "brand/seopilot-icon-512.png",
+      "bytes": 359723,
+      "sha256": "243af1cc5bb49f6a06d8502ff1523e25d9b68cc1c14167284b6eb9b608e566b6"
+    },
+    {
+      "path": "brand/seopilot-ionity-wordmark-blue.png",
+      "bytes": 20950,
+      "sha256": "689a379600cd571dfb22b0221258071e14e1bc20106429216aacb8c5ba086206"
+    },
+    {
+      "path": "brand/seopilot-ionity-wordmark-white.png",
+      "bytes": 11386,
+      "sha256": "e561c47307f9c314f3f20dced7c26b45f6a60eba2107a7732901eda214d7a85a"
+    },
+    {
+      "path": "social/social-blog-medium.svg",
+      "bytes": 628,
+      "sha256": "83a39faac13c4f2ea4b8be015344c776bbbeff43cbe12a23d0b14d22a5d96c68"
+    },
+    {
+      "path": "social/social-bluesky.svg",
+      "bytes": 650,
+      "sha256": "a79e89cda4370041ecbf706670f7a4eb3b0b77c9bcc73257a199038609a4190c"
+    },
+    {
+      "path": "social/social-devto.svg",
+      "bytes": 533,
+      "sha256": "edccc19d2cfedd4e397b3abbf5f28f2ba8b14a7bc0498ce2e07042c3817bbe43"
+    },
+    {
+      "path": "social/social-facebook.svg",
+      "bytes": 511,
+      "sha256": "e4bf8438113dd3da2fa9ee479d809726faa46b29b47513081ea00b2fc23ef1df"
+    },
+    {
+      "path": "social/social-github.svg",
+      "bytes": 823,
+      "sha256": "2b9a1f9007bf1df207130503309a8b73ec761951cc321cc14fbe79e5310b8a77"
+    },
+    {
+      "path": "social/social-gravatar.svg",
+      "bytes": 303,
+      "sha256": "7c7c81fb38097c44bc7280042e9ea8b3df83fe5257a6e215547f4bf53ee5828e"
+    },
+    {
+      "path": "social/social-instagram.svg",
+      "bytes": 505,
+      "sha256": "ac0689dbbea828b78e786394831e58431607573e4f1fb38cd37341ca73a01ca1"
+    },
+    {
+      "path": "social/social-linkedin.svg",
+      "bytes": 601,
+      "sha256": "85bc8cb3d80007112878d965e640f5f323b686c8b17d870626acbcf4817bc3ad"
+    },
+    {
+      "path": "social/social-mastodon.svg",
+      "bytes": 487,
+      "sha256": "ae87629847a702a38b1f22a1ad1c1ca4ada4e849fcfe2f125d5fdf22ddf557f2"
+    },
+    {
+      "path": "social/social-orcid.svg",
+      "bytes": 453,
+      "sha256": "88a7e10493757768be415ad88b24a93fb6d8583f41cb5803cff42d12abd45c42"
+    },
+    {
+      "path": "social/social-personal-aboutme.svg",
+      "bytes": 475,
+      "sha256": "867a7a9756e523a1062726a1dbbbdbb442df0061cf24171b5f6c1bec607320a3"
+    },
+    {
+      "path": "social/social-pinterest.svg",
+      "bytes": 523,
+      "sha256": "e8c4e9dd491ffaa79f5d29da165d33ab03be6cf6c543fff001772485fec75fac"
+    },
+    {
+      "path": "social/social-quora.svg",
+      "bytes": 476,
+      "sha256": "6632d9ae71935f9883c54f82f1a0c20be7b8630d05126e98fe154522542f68d0"
+    },
+    {
+      "path": "social/social-reddit.svg",
+      "bytes": 659,
+      "sha256": "fd394ec63d6bb9b12027291510353b60915b9ea62d7a79ad41f37fd9c4287a9e"
+    },
+    {
+      "path": "social/social-repost.svg",
+      "bytes": 461,
+      "sha256": "2ec278dacae25527d42031148f3f13e68ea8cd95f42d81c16248470691da9af9"
+    },
+    {
+      "path": "social/social-stackoverflow.svg",
+      "bytes": 447,
+      "sha256": "15f34020a6ba6fceb6d81ce8c5c62a4fe0127c930dd3fbade42746d4dd9142b8"
+    },
+    {
+      "path": "social/social-threads.svg",
+      "bytes": 576,
+      "sha256": "ec2c8ea29a0d3df8cfb7c682b4fc28d18d1b46e1b791e0784f852d83185afa1f"
+    },
+    {
+      "path": "social/social-tiktok.svg",
+      "bytes": 434,
+      "sha256": "cc7fbb389ee7f762d070d21ecf5b57533a2f443283fa9b980a47fbdcae109c5f"
+    },
+    {
+      "path": "social/social-x.svg",
+      "bytes": 393,
+      "sha256": "d8f8ae1c47bcde57d2fc0ed185e7ff60066a47c65e0f8c70095939e8196bb73c"
+    },
+    {
+      "path": "social/social-youtube.svg",
+      "bytes": 466,
+      "sha256": "a1b1456addb25c8ed3ee61b993f6b54737c271186c34548cbf9abbf72448b3ad"
+    },
+    {
+      "path": "tokens/tokens.json",
+      "bytes": 1206,
+      "sha256": "baf39dc37ec1052f3222c93acaed46996b4513e950c9da9f998053e15757fdef"
+    },
+    {
+      "path": "tools/tool-3d-scan.svg",
+      "bytes": 511,
+      "sha256": "d27e1327bc2302f8c82eb3693b4eb529162ba24827afbb812e66700ea0a001ce"
+    },
+    {
+      "path": "tools/tool-aeo-score.svg",
+      "bytes": 482,
+      "sha256": "02e896f30be950560db54f4e6ce318d0f2d2ba4daee826af52b6105dead41b4c"
+    },
+    {
+      "path": "tools/tool-analytics.svg",
+      "bytes": 483,
+      "sha256": "80570d9ba6d9a0c33d946a9cc1e9b24e1cca50e16b16e9fbdd5db1bb04a94626"
+    },
+    {
+      "path": "tools/tool-autopilot.svg",
+      "bytes": 445,
+      "sha256": "e34789923dd0cc4da2bb09a81a2877b1645c7623017ca619d63ca043d0504865"
+    },
+    {
+      "path": "tools/tool-cloudflare-connect.svg",
+      "bytes": 501,
+      "sha256": "80008289d67b7862e6c5d992a6f731bb7b6ea22fde883003e6f0802804518a61"
+    },
+    {
+      "path": "tools/tool-directories.svg",
+      "bytes": 489,
+      "sha256": "005c66cf84018bb4431045afe445a145b2bb0ec873156835bd9cb29985bedb8d"
+    },
+    {
+      "path": "tools/tool-indexnow.svg",
+      "bytes": 402,
+      "sha256": "f88138476fd27cef8a18fcb9059149d820908100e8ceb3de1dd5ba5b3dd35fcf"
+    },
+    {
+      "path": "tools/tool-llms-txt.svg",
+      "bytes": 440,
+      "sha256": "50417e092789656fc3bf3157df0afb655177e9542e0b01a635a347918628e0ba"
+    },
+    {
+      "path": "tools/tool-mcp.svg",
+      "bytes": 556,
+      "sha256": "6cc804fddc5e3b56aa30aeb38c7de51311e67560fc4b9eca917ffd65b81108e4"
+    },
+    {
+      "path": "tools/tool-neuro-math.svg",
+      "bytes": 531,
+      "sha256": "dea6e3a14fa4d41e42174caec21b9dca19bec728521d550ea9da4e1d7524ba1f"
+    },
+    {
+      "path": "tools/tool-presence-launchpad.svg",
+      "bytes": 570,
+      "sha256": "3993acb1e732e443d698f889d48dcc694ba11d44d43627c61f5443eff101f8c4"
+    },
+    {
+      "path": "tools/tool-schema.svg",
+      "bytes": 553,
+      "sha256": "3e6aff4c7334e0e22ffab033debcd999ab7564862016e891a380870dd6cd6237"
+    },
+    {
+      "path": "tools/tool-search-console.svg",
+      "bytes": 471,
+      "sha256": "5b30fd508aad0e4a80e9f9cb6b159f1a33e845b55dd986ee51ec0b436dd13bb2"
+    },
+    {
+      "path": "tools/tool-social-profiles.svg",
+      "bytes": 517,
+      "sha256": "5caa785ae2c17f3d2178ac696eaf77fa07b8b0f321a7185146e884baef19f174"
+    }
+  ]
+}
