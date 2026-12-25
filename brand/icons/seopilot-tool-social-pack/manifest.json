@@ -1,18 +1,28 @@
 {
   "name": "SEOPilot Tool & Social Icon Pack",
   "slug": "seopilot-tool-social-pack",
-  "version": "1.0.0",
-  "updated": "2026-12-24",
+  "version": "1.1.0",
+  "updated": "2026-12-25",
   "author": "Johan Wilhelm van Antwerp | Ionity Global (Pty) Ltd | AEDI",
   "governance": "Policy 986 AED",
   "license": "AED 900",
   "counts": {
-    "total": 47,
-    "tools": 14,
-    "social": 20,
+    "total": 59,
+    "tools": 20,
+    "social": 21,
     "brand": 12
   },
   "files": [
+    {
+      "path": "README.md",
+      "bytes": 4619,
+      "sha256": "79248c695c005256ff6e44f9d56bafad95391c77d1926a5659406d2a952bdd00"
+    },
+    {
+      "path": "_folder.yml",
+      "bytes": 824,
+      "sha256": "84334fdf99a709f406ac7467cd292c130371ff92be6ccfa9f0e6aa84d1bb0f89"
+    },
     {
       "path": "brand/pillar-aeo.png",
       "bytes": 75290,
@@ -72,6 +82,16 @@
       "path": "brand/seopilot-ionity-wordmark-white.png",
       "bytes": 11386,
       "sha256": "e561c47307f9c314f3f20dced7c26b45f6a60eba2107a7732901eda214d7a85a"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 7918,
+      "sha256": "64c005e7f1cb7e8777af50a109b1f25006633f0254ce502b2f2a9e07e8384302"
+    },
+    {
+      "path": "preview.html",
+      "bytes": 25980,
+      "sha256": "eb3e78188fda1edf7c67bb357642626068e6f5180334a67769ad83653458e1d1"
     },
     {
       "path": "social/social-blog-medium.svg",
@@ -164,6 +184,11 @@
       "sha256": "cc7fbb389ee7f762d070d21ecf5b57533a2f443283fa9b980a47fbdcae109c5f"
     },
     {
+      "path": "social/social-whatsapp.svg",
+      "bytes": 518,
+      "sha256": "2f7b928e92e342fc902ad0d86e86e4aa3b82ee3e17174155fadc1f4c2c674e12"
+    },
+    {
       "path": "social/social-x.svg",
       "bytes": 393,
       "sha256": "d8f8ae1c47bcde57d2fc0ed185e7ff60066a47c65e0f8c70095939e8196bb73c"
@@ -172,6 +197,11 @@
       "path": "social/social-youtube.svg",
       "bytes": 466,
       "sha256": "a1b1456addb25c8ed3ee61b993f6b54737c271186c34548cbf9abbf72448b3ad"
+    },
+    {
+      "path": "sprite.svg",
+      "bytes": 11582,
+      "sha256": "f27da5a90febddbd646ad4791afff06a8b3e8e21f2ebc1efbc1f23dad8693f55"
     },
     {
       "path": "tokens/tokens.json",
@@ -199,6 +229,16 @@
       "sha256": "e34789923dd0cc4da2bb09a81a2877b1645c7623017ca619d63ca043d0504865"
     },
     {
+      "path": "tools/tool-ci-cd.svg",
+      "bytes": 533,
+      "sha256": "f2a39091e87d97f269c8649fed45c96d919516e3ae741518a65cd2a50dd3438d"
+    },
+    {
+      "path": "tools/tool-cloud-infra.svg",
+      "bytes": 489,
+      "sha256": "8fc46eb945226e05bd74cebe14361b0d352bd21b1a9a789aac1675d623b516c1"
+    },
+    {
       "path": "tools/tool-cloudflare-connect.svg",
       "bytes": 501,
       "sha256": "80008289d67b7862e6c5d992a6f731bb7b6ea22fde883003e6f0802804518a61"
@@ -224,6 +264,11 @@
       "sha256": "6cc804fddc5e3b56aa30aeb38c7de51311e67560fc4b9eca917ffd65b81108e4"
     },
     {
+      "path": "tools/tool-neumathway.svg",
+      "bytes": 572,
+      "sha256": "b06d99f5674e4f1ce84ba0c467a078b31fc8cb0256c5e3e6fd4b211315bc8e5a"
+    },
+    {
       "path": "tools/tool-neuro-math.svg",
       "bytes": 531,
       "sha256": "dea6e3a14fa4d41e42174caec21b9dca19bec728521d550ea9da4e1d7524ba1f"
@@ -234,6 +279,11 @@
       "sha256": "3993acb1e732e443d698f889d48dcc694ba11d44d43627c61f5443eff101f8c4"
     },
     {
+      "path": "tools/tool-rag-vector.svg",
+      "bytes": 601,
+      "sha256": "325c56e6964394590a7cf47bccb56653c9a132086bec11fe4499e9e59b5d27e0"
+    },
+    {
       "path": "tools/tool-schema.svg",
       "bytes": 553,
       "sha256": "3e6aff4c7334e0e22ffab033debcd999ab7564862016e891a380870dd6cd6237"
@@ -242,6 +292,16 @@
       "path": "tools/tool-search-console.svg",
       "bytes": 471,
       "sha256": "5b30fd508aad0e4a80e9f9cb6b159f1a33e845b55dd986ee51ec0b436dd13bb2"
+    },
+    {
+      "path": "tools/tool-security.svg",
+      "bytes": 474,
+      "sha256": "3e481ef2eae4e36e80dca6f463fb0c31ba6a26001a1415d025466a2ed3164de5"
+    },
+    {
+      "path": "tools/tool-sitemap-update.svg",
+      "bytes": 499,
+      "sha256": "4e710a0600beefc81fef23324ffb5c9cd192408dc48dd68262bbce2c1a8c3ce9"
     },
     {
       "path": "tools/tool-social-profiles.svg",

@@ -2,7 +2,7 @@
 ========================================================================================
 AEDI - IONITY GLOBAL - BRAND/ICONS/SEOPILOT-TOOL-SOCIAL-PACK
 Author: Johan Wilhelm van Antwerp | Ionity Global (Pty) Ltd | AEDI
-Version: 1.0.0 | Updated: 2026-12-24 SAST | Governance: Policy 986 AED
+Version: 1.1.0 | Updated: 2026-12-25 SAST | Governance: Policy 986 AED
 (c) 2018-2026 Antwerp Designs | Ionity Global (Pty) Ltd - All Rights Reserved - TM2
 Web: https://seo.ionity.co.za | https://www.ionity.co.za | Ref: https://ionity.today
 Classification: PUBLIC | Building Tomorrow, Today.
@@ -13,11 +13,15 @@ Classification: PUBLIC | Building Tomorrow, Today.
 
 Unified UI glyphs for the SEOPilot free tools, the Profile, Directory & Social Presence Launchpad (44 places) and the 3D Scanning service — plus the official SEOPilot / Ionity Global brand marks.
 
-- **Tools:** 14 stroke glyphs (24×24, `currentColor`) — Search Console, Presence Launchpad, Social profiles, Neuro-Math, MCP, llms.txt, IndexNow, AEO Score, 3D Scanning, Autopilot, 60-Directory Desk, GA4 telemetry, Schema and Cloudflare connect.
-- **Social:** 20 glyphs (24×24, `currentColor`) — LinkedIn, GitHub, Gravatar, X, YouTube, Blog/Medium, Facebook, Dev.to, Personal/About.me, Repost, Instagram, Threads, TikTok, Pinterest, Reddit, Quora, Stack Overflow, Bluesky, Mastodon and ORCID.
+- **Tools:** 20 stroke glyphs (24×24, `currentColor`) — Search Console, Presence Launchpad, Social profiles, Neuro-Math, MCP, llms.txt, IndexNow, AEO Score, 3D Scanning, Autopilot, 60-Directory Desk, GA4 telemetry, Schema and Cloudflare connect.
+- **Social:** 21 glyphs (24×24, `currentColor`) — LinkedIn, GitHub, Gravatar, X, YouTube, Blog/Medium, Facebook, Dev.to, Personal/About.me, Repost, Instagram, Threads, TikTok, Pinterest, Reddit, Quora, Stack Overflow, Bluesky, Mastodon and ORCID.
 - **Brand:** 12 PNG marks — SEOPilot app icon 192/512, favicon, AEDi avatar, pillar icons (seo, aeo, analytics, agentic, authority), Ionity wordmarks blue/white, hero 1200×630.
 - **Tokens:** `tokens/tokens.json` (brand colours #5746e3 / #00a9d4 / #00b39c / #141824 and gradient).
 - **Manifest:** `manifest.json` (file list, bytes, SHA-256).
+
+## v1.1.0 additions (25 Dec 2026)
+- Tools: `tool-sitemap-update.svg`, `tool-neumathway.svg`, `tool-rag-vector.svg`, `tool-security.svg`, `tool-cloud-infra.svg`, `tool-ci-cd.svg`
+- Social: `social-whatsapp.svg`
 
 ## Tools
 
@@ -33,6 +37,12 @@ Unified UI glyphs for the SEOPilot free tools, the Profile, Directory & Social P
 | `tools/tool-llms-txt.svg` | llms.txt |
 | `tools/tool-mcp.svg` | MCP Server |
 | `tools/tool-neuro-math.svg` | Neuro-Math SEO Advisor |
+| `tools/tool-sitemap-update.svg` | Sitemap Lastmod Updater |
+| `tools/tool-neumathway.svg` | Neumathway |
+| `tools/tool-rag-vector.svg` | RAG & vector search |
+| `tools/tool-security.svg` | Security & POPIA |
+| `tools/tool-cloud-infra.svg` | Cloud infrastructure |
+| `tools/tool-ci-cd.svg` | CI / CD pipeline |
 | `tools/tool-presence-launchpad.svg` | Profile & Directory Presence Launchpad |
 | `tools/tool-schema.svg` | Schema / JSON-LD |
 | `tools/tool-search-console.svg` | Search Console |

@@ -9,11 +9,11 @@ license: AED 900
 rights: (c) 2018-2026 Antwerp Designs | Ionity Global (Pty) Ltd - All Rights Reserved - TM2
 web: https://seo.ionity.co.za
 reference: https://www.ionity.co.za
-updated: 2026-12-24
-version: 1.0.0
+updated: 2026-12-25
+version: 1.1.0
 purpose: >-
   UI glyphs (24x24, currentColor) for the SEOPilot free tools, the 44-place Profile, Directory & Social Presence Launchpad and the 3D Scanning service, plus official SEOPilot / Ionity brand PNGs and design tokens.
-asset_count: 47
+asset_count: 59
 formats:
   svg: 34
   png: 12
@@ -22,7 +22,7 @@ formats:
   md: 0
   yml: 1
 categories:
-  tools: 14
-  social: 20
+  tools: 20
+  social: 21
   brand: 12
   tokens: 1
